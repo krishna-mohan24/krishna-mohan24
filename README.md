@@ -1,6 +1,6 @@
 <div align="center">
 
-# Krishna Rallabandi
+# Krishna Mohan Rallabandi
 
 ### AI Engineer · Forward Deployed Engineer
 **Engineering Lead, AI Platforms**
