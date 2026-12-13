@@ -2,12 +2,13 @@
 
 # Krishna Rallabandi
 
-### Senior Software Engineer · Agentic AI & Python Backends
+### AI Engineer · Forward Deployed Engineer
+**Engineering Lead, AI Platforms**
 
-I build production AI agents end to end: LLM agents, APIs, frontend and cloud infrastructure on GCP, AWS and Azure.
+I take ambiguous business problems to production AI agents: LLM agents, APIs, frontend and cloud, shipped end to end for real clients.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-km--r-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/km-r)
-![Open to](https://img.shields.io/badge/Open_to-AI_Engineer_·_Forward_Deployed_Engineer-2ea44f)
+![Open to](https://img.shields.io/badge/Open_to-AI_Engineer_·_Forward_Deployed_·_Applied_AI-2ea44f)
 ![Location](https://img.shields.io/badge/US-Remote_·_Hybrid_·_On--site-555)
 
 </div>
@@ -16,9 +17,22 @@ I build production AI agents end to end: LLM agents, APIs, frontend and cloud in
 
 ## ⚡ Impact at a glance
 
-| 30+ min → 5–8 min | 10 microservices | 0 incidents | 2 AI platforms |
+| 30+ min → 5–8 min | 2 AI platforms | Human-in-the-loop | 10 microservices |
 |:---:|:---:|:---:|:---:|
-| audit turnaround per video, now in production | delivered in a 22-engineer MuleSoft-to-AWS migration | across the 3 deployment waves I owned | led, with teams of 5 and 3 |
+| audit turnaround per video, in production | led, greenfield, teams of 5 and 3 | auditors approve every AI finding | MuleSoft-to-AWS migration, 0 incidents on my 3 waves |
+
+## 🤖 What I build
+
+- **Video-audit agents for enterprise clients:** Google ADK agents (Gemini on Vertex AI) and Python LangChain agents (LLMs on Azure AI Foundry) review audit videos and return Pydantic-validated structured findings.
+- **Production by design:** event-driven pipelines on Pub/Sub and Container Apps, FastAPI services, pytest suites and agent evaluations as CI quality gates, Terraform for infrastructure.
+- **Rollout:** ~200 videos/week in development, in production now and expanding zone by zone toward 1,000/week.
+
+## 🤝 How I work (Forward Deployed style)
+
+- **Problem first:** start from the on-site workflow (inspectors walking each zone) and redesign it: workers record, agents analyse, the auditor reviews from the office.
+- **Know the limits:** blurry or incomplete video lowers accuracy, so the system asks for a re-record instead of guessing.
+- **Humans stay in control:** AI proposes, a person approves.
+- **Lead and ship:** I lead the teams and deliver each application end to end.
 
 ## 🚀 Featured projects
 
@@ -30,32 +44,24 @@ I build production AI agents end to end: LLM agents, APIs, frontend and cloud in
 
 **Currently exploring (private repos):** governed proactive agents with human-approved writes (LangGraph, MCP, OpenTelemetry), LangChain guardrails and red-teaming, and checking what AI agents *declare* against what they actually *do*.
 
-## 💼 What I do at work
-
-- **AI audit platforms:** Python LangChain and Google ADK agents (Gemini on Vertex AI, LLMs on Azure AI Foundry) review audit videos and return structured, validated findings through FastAPI services.
-- **MuleSoft-to-AWS migration:** owned 3 of 7 deployment waves in a 22-engineer program.
-- **Payments:** owned the Stripe Checkout integration for an app store end to end.
-
-## 🧰 Tech stack
+## 🧰 AI & agent stack
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?logo=openjdk&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
 ![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?logo=langchain&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
-![GCP](https://img.shields.io/badge/-GCP-4285F4?logo=googlecloud&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-FF9900?logo=amazonwebservices&logoColor=white)
-![Azure](https://img.shields.io/badge/-Azure-0078D4?logo=microsoftazure&logoColor=white)
-![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![Google ADK](https://img.shields.io/badge/-Google_ADK-4285F4?logo=google&logoColor=white)
+![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?logo=googlegemini&logoColor=white)
+![Vertex AI](https://img.shields.io/badge/-Vertex_AI-4285F4?logo=googlecloud&logoColor=white)
+![Azure AI Foundry](https://img.shields.io/badge/-Azure_AI_Foundry-0078D4?logo=microsoftazure&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/-Pydantic-E92063?logo=pydantic&logoColor=white)
+
+RAG · tool calling · agent evaluations · prompt engineering · structured outputs
 
 <details>
-<summary><b>Full stack</b></summary>
+<summary><b>Backend, cloud & DevOps</b></summary>
 
-- **AI & agents:** Google ADK · LangChain · Spring AI · Gemini / Vertex AI · Azure AI Foundry · RAG · tool calling · agent evaluations · prompt engineering
-- **Backend & data:** FastAPI · Pydantic · SQLAlchemy · asyncio · Spring Boot · REST · GraphQL · Kafka · IBM MQ · Redis · Stripe · ELK · PostgreSQL · MySQL · MongoDB · Flyway
+- **Languages & frontend:** Python · TypeScript · JavaScript · Java · SQL · React · Angular
+- **Backend & data:** FastAPI · SQLAlchemy · asyncio · Spring Boot · REST · GraphQL · Kafka · IBM MQ · Redis · Stripe · ELK · PostgreSQL · MySQL · MongoDB · Flyway
 - **GCP:** Cloud Run, Pub/Sub, Vertex AI, Cloud SQL, Cloud Storage, Secret Manager, Cloud Build
 - **AWS:** Lambda, Step Functions, ECS Fargate, EKS, API Gateway, SQS, Cognito, ElastiCache
 - **Azure:** Container Apps, AI Foundry, API Management, Static Web Apps, Key Vault, Application Insights
@@ -70,4 +76,4 @@ Certified: Generative AI with LLMs (DeepLearning.AI, AWS) · Advanced Prompt Eng
 
 ## 📫 Let's talk
 
-[LinkedIn](https://www.linkedin.com/in/km-r) · open to Senior AI / Forward Deployed Engineer roles
+[LinkedIn](https://www.linkedin.com/in/km-r) · open to AI Engineer and Forward Deployed Engineer roles
